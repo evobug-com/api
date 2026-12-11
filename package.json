@@ -30,7 +30,7 @@
 		"oxlint-tsgolint": "^0.25.0"
 	},
 	"dependencies": {
-		"@electric-sql/pglite": "^0.6.1",
+		"@electric-sql/pglite": "^0.6.2",
 		"@orpc/client": "^1.17.3",
 		"@orpc/contract": "^1.17.3",
 		"@orpc/server": "^1.17.3",
