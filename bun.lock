@@ -18,7 +18,7 @@
       },
       "devDependencies": {
         "@types/bun": "^1.4.5",
-        "@types/node-cron": "^3.0.11",
+        "@types/node-cron": "^4.6.0",
         "@types/pg": "^8.23.1",
         "@typescript/native-preview": "latest",
         "csv-parse": "^6.2.1",
@@ -170,7 +170,7 @@
 
     "@types/node": ["@types/node@24.6.2", "", { "dependencies": { "undici-types": "~7.13.0" } }, "sha512-d2L25Y4j+W3ZlNAeMKcy7yDsK425ibcAOO2t7aPTz6gNMH0z2GThtwENCDc0d/Pw9wgyRqE5Px1wkV7naz8ang=="],
 
-    "@types/node-cron": ["@types/node-cron@3.0.11", "", {}, "sha512-0ikrnug3/IyneSHqCBeslAhlK2aBfYek1fGo4bP4QnZPmiqSGRK+Oy7ZMisLWkesffJvQ1cqAcBnJC+8+nxIAg=="],
+    "@types/node-cron": ["@types/node-cron@4.6.0", "", { "dependencies": { "node-cron": "*" } }, "sha512-W+qhXKkYVo4sZhZ/cDDP/pkgQFNGyQ805+kTYOCz9BOoMiZphFr31gpWur6LY2BdgN9n0gDINbMyo3b102tj+A=="],
 
     "@types/pg": ["@types/pg@8.23.1", "", { "dependencies": { "@types/node": "*", "pg-protocol": "*", "pg-types": "^2.2.0" } }, "sha512-fKVHpikPdg4GKks3JuLEhvwSyvwzF23hnabPy6DD8ljVbC7+6J5dQzdv4arV6jqq57djnMgs1HKBxX4P8aBI3A=="],
 
