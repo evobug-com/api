@@ -12,13 +12,13 @@
         "drizzle-orm": "1.0.0-rc.6",
         "drizzle-zod": "1.0.0-beta.14-56703c9",
         "jose": "^6.3.1",
-        "node-cron": "^4.6.0",
+        "node-cron": "^4.6.2",
         "pg": "^8.23.1",
         "zod": "^4.6.7",
       },
       "devDependencies": {
         "@types/bun": "^1.5.0",
-        "@types/node-cron": "^3.0.11",
+        "@types/node-cron": "^4.6.0",
         "@types/pg": "^8.23.1",
         "@typescript/native-preview": "latest",
         "csv-parse": "^6.2.1",
@@ -170,7 +170,7 @@
 
     "@types/node": ["@types/node@24.6.2", "", { "dependencies": { "undici-types": "~7.13.0" } }, "sha512-d2L25Y4j+W3ZlNAeMKcy7yDsK425ibcAOO2t7aPTz6gNMH0z2GThtwENCDc0d/Pw9wgyRqE5Px1wkV7naz8ang=="],
 
-    "@types/node-cron": ["@types/node-cron@3.0.11", "", {}, "sha512-0ikrnug3/IyneSHqCBeslAhlK2aBfYek1fGo4bP4QnZPmiqSGRK+Oy7ZMisLWkesffJvQ1cqAcBnJC+8+nxIAg=="],
+    "@types/node-cron": ["@types/node-cron@4.6.0", "", { "dependencies": { "node-cron": "*" } }, "sha512-W+qhXKkYVo4sZhZ/cDDP/pkgQFNGyQ805+kTYOCz9BOoMiZphFr31gpWur6LY2BdgN9n0gDINbMyo3b102tj+A=="],
 
     "@types/pg": ["@types/pg@8.23.1", "", { "dependencies": { "@types/node": "*", "pg-protocol": "*", "pg-types": "^2.2.0" } }, "sha512-fKVHpikPdg4GKks3JuLEhvwSyvwzF23hnabPy6DD8ljVbC7+6J5dQzdv4arV6jqq57djnMgs1HKBxX4P8aBI3A=="],
 
@@ -212,7 +212,7 @@
 
     "jsbi": ["jsbi@4.3.2", "", {}, "sha512-9fqMSQbhJykSeii05nxKl4m6Eqn2P6rOlYiS+C5Dr/HPIU/7yZxu5qzbs40tgaFORiw2Amd0mirjxatXYMkIew=="],
 
-    "node-cron": ["node-cron@4.6.0", "", {}, "sha512-Si/bzYiKRHOB8/a99T2+SDGN582ONDMSTlJr5oCkT6GtnqPjZ2s10eoQRYkW9ZHwjVxONL+W8Fb+qR0AHMQsdg=="],
+    "node-cron": ["node-cron@4.6.2", "", {}, "sha512-PWXJcZTIhLWupuQshh7rquSVzgMzadr5TJ/wzFL1AjX9xwrD3GuxjULoISReh36ie++LCkQg7EtTJBAdpwoNrg=="],
 
     "openapi-types": ["openapi-types@12.1.3", "", {}, "sha512-N4YtSYJqghVu4iek2ZUvcN/0aqH1kRDuNqzcycDxhOUpg7GdvLa2F3DgS6yBNhInhv2r/6I0Flkn7CqL8+nIcw=="],
 
